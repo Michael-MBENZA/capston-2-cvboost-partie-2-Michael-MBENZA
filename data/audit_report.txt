@@ -1,0 +1,4 @@
+=== RAPPORT D'AUDIT SÉCURITÉ ===
+Sains : 3 | Alertes : 1
+
+Ligne 3 : Alerte Sécurité - Fichier trop lourd détecté pour USER_003 (12.5 Mo)

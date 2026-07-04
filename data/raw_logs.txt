@@ -1,0 +1,5 @@
+2026-06-28 10:15:21 | USER_001 | cv_developpeur_python.pdf | 1.4 Mo
+2026-06-28 10:18:43 | USER_002 | photo_vacances.png | 3.1 Mo
+2026-06-28 10:20:00 | USER_003 | archive_cv_massif.docx | 12.5 Mo
+2026-06-28 10:22:15 | USER_004 | cv_administrateur_reseau.docx | 2.1 Mo
+Ligne corrompue sans séparateur pour tester la résilience
